@@ -1,11 +1,11 @@
 <p align="center">
-  <img src="assets/icon.png" width="128" height="128" alt="Playlit app icon">
+  <img src="assets/playlit-icon.png" width="128" height="128" alt="Playlit app icon">
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/wordmark-on-dark.png">
-    <img src="assets/wordmark-on-light.png" width="220" alt="Playlit">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/playlit-wordmark-on-dark.png">
+    <img src="assets/playlit-wordmark-on-light.png" width="220" alt="Playlit">
   </picture>
 </p>
 
