@@ -3,18 +3,6 @@
   <channel>
     <title>Playlit</title>
     <item>
-      <title>Playlit 1.3.1</title>
-      <pubDate>Wed, 09 Dec 2026 11:38:13 +0000</pubDate>
-      <sparkle:version>21</sparkle:version>
-      <sparkle:shortVersionString>1.3.1</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-      <sparkle:releaseNotesLink>https://github.com/halebop17/playlit-releases/releases/tag/v1.3.1</sparkle:releaseNotesLink>
-      <enclosure url="https://github.com/halebop17/playlit-releases/releases/download/v1.3.1/Playlit-1.3.1.dmg"
-                 length="57961684"
-                 type="application/octet-stream"
-                 sparkle:edSignature="n56W1JR2/YgjGS6wTCJq7yCOjAZOQbQWSCnJZTrSgB/5ZTKJmis3ZfNWtJAQtfOZHRBFiwDUWaGBtOwJNPLHCQ==" />
-    </item>
-    <item>
       <title>Playlit 1.3.0</title>
       <pubDate>Mon, 07 Dec 2026 08:21:30 -0000</pubDate>
       <sparkle:version>20</sparkle:version>
