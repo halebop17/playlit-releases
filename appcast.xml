@@ -8,7 +8,9 @@
       <sparkle:version>22</sparkle:version>
       <sparkle:shortVersionString>1.3.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-      <sparkle:releaseNotesLink>https://github.com/halebop17/playlit-releases/releases/tag/v1.3.1</sparkle:releaseNotesLink>
+      <description><![CDATA[
+<p><b>New: Report a Problem.</b> Choose Help → Report a Problem… or Settings → General → Feedback, say what happened, and Playlit opens an email to us in your mail app. It comes with Playlit's version and a diagnostics file attached, with passwords, keys and addresses taken out. You see all of it before you send.</p>
+      ]]></description>
       <enclosure url="https://github.com/halebop17/playlit-releases/releases/download/v1.3.1/Playlit-1.3.1.dmg"
                  length="57961753"
                  type="application/octet-stream"
@@ -20,7 +22,9 @@
       <sparkle:version>20</sparkle:version>
       <sparkle:shortVersionString>1.3.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-      <sparkle:releaseNotesLink>https://github.com/halebop17/playlit-releases/releases/tag/v1.3.0</sparkle:releaseNotesLink>
+      <description><![CDATA[
+<p><b>Flimmer is now Playlit.</b> A new name, a new icon and a coral accent: the same app underneath. Your library, settings, watch history and licence carry over as they are, and your Flimmer Pro licence key works as a Playlit Pro key.</p>
+      ]]></description>
       <enclosure url="https://github.com/halebop17/playlit-releases/releases/download/v1.3.0/Playlit-1.3.0.dmg"
                  length="57579859"
                  type="application/octet-stream"
@@ -32,7 +36,10 @@
       <sparkle:version>17</sparkle:version>
       <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-      <sparkle:releaseNotesLink>https://github.com/halebop17/playlit-releases/releases/tag/v1.2.0</sparkle:releaseNotesLink>
+      <description><![CDATA[
+<p>Adding a source is now one <b>Add Source</b> button: choose Jellyfin, Emby, Plex, a network share or a folder, and flimmer shows only that form. The same choice opens setup, Home, the sidebar and Settings → Sources.</p>
+<ul><li><b>Skip Intro and Skip Credits</b> for more films and episodes: from the markers your Plex, Emby or Jellyfin server keeps, and from TheIntroDB when neither the server nor the file knows. Turn the online lookup off in Settings → Playback.</li><li><b>Preview frames on the seek bar</b> for films streamed from Plex, Emby and Jellyfin.</li><li><b>Blu-ray and DVD disc images (ISO)</b> join the library and play their main title; 4K and HDR discs with Flimmer Pro.</li><li><b>Trakt:</b> connect your account in Settings → Trakt to scrobble what you watch, send the titles you mark as watched, and import your Trakt history.</li><li><b>Media keys, AirPods and Now Playing</b> in Control Center play, pause and skip whatever flimmer is playing.</li><li><b>Styled ASS subtitles</b> can show in a plain font and your subtitle colour.</li><li><b>Crash reports</b> stay on your Mac until you read one and choose to send it, in Settings → General.</li></ul>
+      ]]></description>
       <enclosure url="https://github.com/halebop17/playlit-releases/releases/download/v1.2.0/Flimmer-1.2.0.dmg"
                  length="57765338"
                  type="application/octet-stream"
@@ -44,7 +51,10 @@
       <sparkle:version>14</sparkle:version>
       <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-      <sparkle:releaseNotesLink>https://github.com/halebop17/playlit-releases/releases/tag/v1.1.0</sparkle:releaseNotesLink>
+      <description><![CDATA[
+<p>Flimmer now plays your library from a media server. Choose <b>Add source → Media Server…</b> and add a Jellyfin (10.9 or later), Emby (4.8 or later) or Plex server. Its movies and shows join your library next to your own files, play the original file straight from the server, and watched state and resume points stay in sync both ways. Plex signs in with your Plex account. Playing from Plex away from home may need Plex Pass or a Remote Watch Pass.</p>
+<p>Click any source in the sidebar to see only its titles. Server libraries carry a PLEX, JELLYFIN or EMBY badge, and movie and show pages say where a title's files are and which copy plays.</p>
+      ]]></description>
       <enclosure url="https://github.com/halebop17/playlit-releases/releases/download/v1.1.0/Flimmer-1.1.0.dmg"
                  length="56422258"
                  type="application/octet-stream"
@@ -56,7 +66,9 @@
       <sparkle:version>12</sparkle:version>
       <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-      <sparkle:releaseNotesLink>https://github.com/halebop17/playlit-releases/releases/tag/v1.0.1</sparkle:releaseNotesLink>
+      <description><![CDATA[
+<p>The free trial now runs for 30 days instead of 14. If you are already in your trial, you get the extra days too.</p>
+      ]]></description>
       <enclosure url="https://github.com/halebop17/playlit-releases/releases/download/v1.0.1/Flimmer-1.0.1.dmg"
                  length="55759092"
                  type="application/octet-stream"
@@ -68,7 +80,9 @@
       <sparkle:version>11</sparkle:version>
       <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-      <sparkle:releaseNotesLink>https://github.com/halebop17/playlit-releases/releases/tag/v1.0.0</sparkle:releaseNotesLink>
+      <description><![CDATA[
+<p>The first release of Flimmer: a media library and player for the Mac.</p>
+      ]]></description>
       <enclosure url="https://github.com/halebop17/playlit-releases/releases/download/v1.0.0/Flimmer-1.0.0.dmg"
                  length="55758518"
                  type="application/octet-stream"
