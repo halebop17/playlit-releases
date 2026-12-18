@@ -3,6 +3,20 @@
   <channel>
     <title>Playlit</title>
     <item>
+      <title>Playlit 1.4.2</title>
+      <pubDate>Fri, 18 Dec 2026 16:30:25 +0000</pubDate>
+      <sparkle:version>25</sparkle:version>
+      <sparkle:shortVersionString>1.4.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul><li><b>New:</b> Report a Problem… in the Help menu and a new Support tab in Settings send bug reports, ideas and questions with screenshots straight to Monokern support.</li><li><b>New:</b> Help menu: Playlit Manual and What’s New in Playlit open the manual and changelog on monokern.app.</li><li><b>Improved:</b> “Lost your key?” opens the Monokern licence portal, where you can see your keys and Macs.</li></ul>
+      ]]></description>
+      <enclosure url="https://github.com/halebop17/playlit-releases/releases/download/v1.4.2/Playlit-1.4.2.dmg"
+                 length="58260523"
+                 type="application/octet-stream"
+                 sparkle:edSignature="ZLYXJYgOo3SdT2aEF+pPo7VzWR/0IpUmq/Uc408oIb5rVn8YItfmn+w1Jn7K26NV4+iMefsRkHWDCzQwRijcAA==" />
+    </item>
+    <item>
       <title>Playlit 1.4.1</title>
       <pubDate>Tue, 15 Dec 2026 15:38:05 +0000</pubDate>
       <sparkle:version>24</sparkle:version>
