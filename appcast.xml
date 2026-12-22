@@ -3,6 +3,20 @@
   <channel>
     <title>Playlit</title>
     <item>
+      <title>Playlit 1.4.3</title>
+      <pubDate>Tue, 22 Dec 2026 16:24:20 +0000</pubDate>
+      <sparkle:version>26</sparkle:version>
+      <sparkle:shortVersionString>1.4.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul><li><b>Improved:</b> A file Playlit can’t match plays straight away: Play is on its card, with Fix match beside it, and in its right-click menu.</li></ul>
+      ]]></description>
+      <enclosure url="https://github.com/halebop17/playlit-releases/releases/download/v1.4.3/Playlit-1.4.3.dmg"
+                 length="58306641"
+                 type="application/octet-stream"
+                 sparkle:edSignature="4qGSW4f1Ph5CcSaXCdCd58EbUb5305EwOMVMHYifGdZd5H+fcjgLcoDP1Z1ZyNtkqs1bhweeU2E/m8aAW7Z3CA==" />
+    </item>
+    <item>
       <title>Playlit 1.4.2</title>
       <pubDate>Fri, 18 Dec 2026 16:30:25 +0000</pubDate>
       <sparkle:version>25</sparkle:version>
