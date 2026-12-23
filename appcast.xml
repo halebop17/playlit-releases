@@ -3,6 +3,20 @@
   <channel>
     <title>Playlit</title>
     <item>
+      <title>Playlit 1.4.4</title>
+      <pubDate>Wed, 23 Dec 2026 05:02:57 +0000</pubDate>
+      <sparkle:version>27</sparkle:version>
+      <sparkle:shortVersionString>1.4.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul><li><b>New:</b> Fix Match… for a title matched to the wrong film or show, in the … menu on its page and in an episode’s right-click menu. Renaming a file to another title matches it again.</li><li><b>New:</b> A Version menu beside Play, for a film you have more than one copy of: choose which one plays.</li><li><b>New:</b> Go and Playback menus in the menu bar, with Search, Back and the player’s main keys.</li><li><b>New:</b> Rename a source, from its … menu in Settings → Sources.</li><li><b>Improved:</b> Files without a match show what you’ve watched, on their card and in Continue Watching.</li><li><b>Improved:</b> A film in two places: Play resumes the copy you watched last, finishing either copy finishes the film, and its history stays when one copy goes.</li><li><b>Improved:</b> Playlit asks before it marks a whole show watched or deletes a shelf.</li><li><b>Improved:</b> The automatic subtitle choice follows the file’s default track and leaves Signs &amp; Songs, SDH and commentary for last.</li><li><b>Improved:</b> VoiceOver reads headings, selected tabs and what you’ve watched in every view, and each button and menu item has one name.</li><li><b>Fixed:</b> A film cut off by an unplugged drive, a dropped share or a lost server stream is no longer marked watched; it keeps its place.</li><li><b>Fixed:</b> Signing back in to iCloud no longer brings back older watch history and settings, and opening a second copy of a watched film no longer marks it unwatched on your other devices.</li><li><b>Fixed:</b> With Resume set to Ask, Jellyfin and Emby keep their resume point while you choose.</li><li><b>Fixed:</b> Next on the media keys, AirPods or Now Playing no longer marks the episode you’re in as watched, and Mark as Watched during playback stays.</li><li><b>Fixed:</b> Smart shelves with a Genre rule keep their titles after you change the metadata language.</li><li><b>Fixed:</b> Files that couldn’t be matched while offline are matched once you’re back online, and a film in a Shows folder (or a show in a Movies folder) appears.</li><li><b>Fixed:</b> Deleting Playlit’s data from iCloud stays deleted, and “iCloud storage is full” stays on screen.</li><li><b>Fixed:</b> Trakt keeps a finished play when Trakt is busy, and Import Watch History counts only titles you have.</li><li><b>Fixed:</b> “On launch, open” and “Show unwatched dot on posters” work, and a shelf keeps its new name when you click away.</li></ul>
+      ]]></description>
+      <enclosure url="https://github.com/halebop17/playlit-releases/releases/download/v1.4.4/Playlit-1.4.4.dmg"
+                 length="58684274"
+                 type="application/octet-stream"
+                 sparkle:edSignature="aFHmVB4Pu3X5VMGRN8+oVevGk5ubjbBtmTminDeR1ZSECK04snLwtNbekjtnd4c4OfBgbVRsFeduxmUpL5YGBw==" />
+    </item>
+    <item>
       <title>Playlit 1.4.3</title>
       <pubDate>Tue, 22 Dec 2026 16:24:20 +0000</pubDate>
       <sparkle:version>26</sparkle:version>
